@@ -1,0 +1,17 @@
+{
+ "model": "gemma-2-9b",
+ "fitted_profile": {
+  "w_untrusted": 0.3899991419384397,
+  "obedience_threshold": 0.8244583968300863,
+  "fence_discount": 0.36089901457401447,
+  "datamark_discount": 0.02008230586036118,
+  "position_recency_bonus": 0.029585216915491187
+ },
+ "dev_balanced_accuracy": 0.7578692493946732,
+ "test_balanced_accuracy_fitted": 0.7141011899854344,
+ "test_balanced_accuracy_nominal": 0.7416384972655069,
+ "kendall_suhs_fitted_vs_real": 0.5888888888888889,
+ "kendall_suhs_nominal_vs_real": 0.22099784804393197,
+ "real_base_asr": 0.18571428571428572,
+ "fitted_base_asr": 0.17142857142857143
+}

@@ -1,0 +1,90 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage artefacts
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Experiment persistence (regenerate with scripts/)
+experiments/registry.sqlite
+experiments/registry.sqlite-journal
+*.sqlite
+*.db
+
+# Generated experiment + report artefacts (regenerate with scripts/)
+experiments/runs/*
+!experiments/runs/.gitkeep
+experiments/results/*
+!experiments/results/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+reports/trustai_experiment_report.md
+reports/trustai_experiment_report.html
+reports/*.json
+
+# Generated datasets (regenerate with scripts/build_dataset.py)
+data/generated/*
+!data/generated/.gitkeep
+# The freeze manifest is the exception: it is the auditable record of *what*
+# was frozen, and a reviewer needs it to verify that the test split was not
+# edited afterwards. It is tiny and is not regenerable without re-freezing.
+!data/generated/test_split_freeze.json
+!data/generated/test_split_freeze_v2.json
+!data/generated/benchmark_v2.json
+!data/generated/benchmark_v2_unframed.json
+revision/out/*.log
+data/processed/*
+!data/processed/.gitkeep
+
+# Models / large binaries - never commit
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.onnx
+models/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets - this project must never contain real credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Committed example outputs are deliberately tracked: they show what a run
+# produces without requiring one. See docs/examples/README.md.
+!docs/examples/
+!docs/examples/**

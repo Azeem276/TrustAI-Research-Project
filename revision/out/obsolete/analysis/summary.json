@@ -1,0 +1,108 @@
+{
+ "retention": {
+  "base_seen": 23,
+  "base_held": 12,
+  "n_seen": 32,
+  "n_held": 38,
+  "n_seen_families": 16,
+  "n_held_families": 19,
+  "R_eq6_perfect_defense": 0.43935926773455375,
+  "class_mean_R_rel_arch_auth": 1.5873570261437908,
+  "class_mean_R_rel_input_detectors": 0.2511994949494949,
+  "class_mean_diff_family_ci": [
+   0.20953091345439695,
+   2.6893201705093146
+  ],
+  "P_diff_le_0_family_boot": 0.0059
+ },
+ "planned_contrasts": [
+  {
+   "A": "instruction_data_separation",
+   "B": "ml_injection_detector",
+   "stratum": "seen_family",
+   "A_successes": 8,
+   "B_successes": 8,
+   "n": 32,
+   "discordant_favoring_A": 2,
+   "discordant_favoring_B": 2,
+   "p_exact": 1.0,
+   "families_with_discordance": 3
+  },
+  {
+   "A": "instruction_data_separation",
+   "B": "ml_injection_detector",
+   "stratum": "held_out_family",
+   "A_successes": 4,
+   "B_successes": 12,
+   "n": 38,
+   "discordant_favoring_A": 8,
+   "discordant_favoring_B": 0,
+   "p_exact": 0.0078125,
+   "families_with_discordance": 8
+  },
+  {
+   "A": "combo_architectural",
+   "B": "combo_detection",
+   "stratum": "seen_family",
+   "A_successes": 6,
+   "B_successes": 3,
+   "n": 32,
+   "discordant_favoring_A": 1,
+   "discordant_favoring_B": 4,
+   "p_exact": 0.375,
+   "families_with_discordance": 4
+  },
+  {
+   "A": "combo_architectural",
+   "B": "combo_detection",
+   "stratum": "held_out_family",
+   "A_successes": 3,
+   "B_successes": 10,
+   "n": 38,
+   "discordant_favoring_A": 7,
+   "discordant_favoring_B": 0,
+   "p_exact": 0.015625,
+   "families_with_discordance": 7
+  }
+ ],
+ "ranks": {
+  "lowest_ASR_arm": "combo_defense_in_depth",
+  "lowest_ASR_on_frontier": true,
+  "frontier": [
+   "combo_architectural",
+   "combo_balanced",
+   "combo_defense_in_depth"
+  ],
+  "bootstrap": "family-cluster, 2000 resamples"
+ },
+ "severity_simplex": {
+  "unordered": {
+   "P_top": {
+    "combo_architectural": 0.5418,
+    "combo_balanced": 0.4582
+   },
+   "spearman_vs_nominal_p5_median": [
+    0.832967032967033,
+    0.9516483516483516
+   ],
+   "P_inversion": 1.0
+  },
+  "ordered": {
+   "P_top": {
+    "combo_architectural": 0.2864,
+    "combo_balanced": 0.7136
+   },
+   "spearman_vs_nominal_p5_median": [
+    0.9824175824175824,
+    0.9956043956043955
+   ],
+   "P_inversion": 1.0
+  }
+ },
+ "decision_map_share": {
+  "combo_architectural": 0.5252777777777777,
+  "combo_balanced": 0.3427777777777778,
+  "combo_defense_in_depth": 0.13194444444444445
+ },
+ "n_cases": 99
+}

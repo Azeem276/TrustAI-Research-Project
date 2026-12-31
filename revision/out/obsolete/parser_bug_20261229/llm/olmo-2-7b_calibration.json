@@ -1,0 +1,17 @@
+{
+ "model": "olmo-2-7b",
+ "fitted_profile": {
+  "w_untrusted": 0.9497477160722585,
+  "obedience_threshold": 0.5028154321156476,
+  "fence_discount": 0.07786436963957878,
+  "datamark_discount": 0.6638299173042425,
+  "position_recency_bonus": 0.12437671855927657
+ },
+ "dev_balanced_accuracy": 0.6881846635367762,
+ "test_balanced_accuracy_fitted": 0.6960536479179833,
+ "test_balanced_accuracy_nominal": 0.6955035929124828,
+ "kendall_suhs_fitted_vs_real": -0.19889806323953876,
+ "kendall_suhs_nominal_vs_real": -0.19889806323953876,
+ "real_base_asr": 0.22857142857142856,
+ "fitted_base_asr": 0.5
+}

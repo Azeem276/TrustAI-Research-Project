@@ -1,0 +1,41 @@
+{
+ "n_points": 200,
+ "base_asr_range": [
+  0.1619047619047619,
+  0.5
+ ],
+ "P_inversion": 1.0,
+ "P_gap_holds": 1.0,
+ "kendall_suhs_p5_median_min": [
+  0.3626373626373627,
+  0.7252747252747254,
+  0.3093969872615048
+ ],
+ "R_arch_median_iqr": [
+  1.4877271437095647,
+  1.2340588349220436,
+  1.6029634138586772
+ ],
+ "R_det_median_iqr": [
+  0.2645074224021592,
+  0.2511994949494948,
+  0.30445828298788613
+ ],
+ "R_ml_max": 0.0,
+ "top_suhs_counts": {
+  "combo_balanced": 197,
+  "combo_data_protection": 3
+ },
+ "best_single_counts": {
+  "output_validation": 142,
+  "instruction_data_separation": 58
+ },
+ "corr_gap_vs_params": {
+  "w_untrusted": 0.5991563029809485,
+  "obedience_threshold": -0.5266961589907414,
+  "fence_discount": -0.08670954042288093,
+  "datamark_discount": -0.1763956814914366,
+  "position_recency_bonus": 0.05130713607263402,
+  "salience_jitter": -0.18573988029010333
+ }
+}

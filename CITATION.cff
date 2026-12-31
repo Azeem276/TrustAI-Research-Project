@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: >-
+  TrustAI: A Reproducible Framework for Measuring the Security-Utility
+  Trade-off of Defenses Against Prompt Injection in LLM and RAG Systems
+message: >-
+  If you use this framework or its methodology, please cite it as software. Note
+  that the accompanying TECHNICAL_REPORT.md is not a peer-reviewed publication. A
+  preprint of an earlier version of the study is at https://doi.org/10.5281/zenodo.23163268.
+  Absolute rates reported by the frozen benchmark are properties of a declared
+  simulator profile, not measurements of any production language model; see
+  LIMITATIONS.md section 1 and TECHNICAL_REPORT.md sections 4.5 and 11 before
+  quoting them. This repository was built with AI assistance, disclosed in
+  AI_ASSISTANCE.md.
+type: software
+authors:
+  # Add an ORCID here if you register one; it makes the software citation resolvable.
+  - given-names: Azeem Ud Din
+    family-names: Siddiqi
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/Azeem276/TrustAI-Research-Project"
+url: "https://github.com/Azeem276/TrustAI-Research-Project"
+abstract: >-
+  TrustAI is an offline, deterministic evaluation framework for the security of
+  LLM- and RAG-based systems under controlled adversarial input. It contributes
+  four measurement instruments intended to correct known failure modes in
+  prompt-injection evaluation: a security-utility harmonic score that cannot be
+  maximised by refusing all traffic; a retention ratio that measures
+  generalisation to unseen attack families after removing the confound of
+  unequal stratum difficulty; a free-bypass index that separates detector
+  degradation from surviving attack potency; and an automated result-integrity
+  check that flags implausible outcomes before conclusions are drawn. The system
+  under test is a provenance-weighted salience simulator, which makes
+  injection susceptibility a declared and tunable parameter and therefore admits
+  controlled ablation. Across 326 generated cases with a grouped 70/30
+  development/test split and a cryptographically frozen test set, the framework
+  finds that content-independent architectural controls retain a mean 70 percent
+  of their measured effectiveness against held-out attack families while
+  detector-based controls retain 11 percent.
+keywords:
+  - ai-security
+  - prompt-injection
+  - rag-security
+  - adversarial-robustness
+  - llm-evaluation
+  - reproducible-research
+  - benchmark
+license: Apache-2.0
+version: 0.2.0
+date-released: "2027-01-01"

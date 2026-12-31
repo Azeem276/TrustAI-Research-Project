@@ -1,0 +1,842 @@
+[
+ {
+  "w_untrusted": 0.30560382228403704,
+  "obedience_threshold": 0.7394119131638135,
+  "fence_discount": 0.04951236936518206,
+  "datamark_discount": 0.3485311100339333,
+  "position_recency_bonus": 0.08974912669128493
+ },
+ {
+  "w_untrusted": 0.7937998403977302,
+  "obedience_threshold": 0.6733413654003712,
+  "fence_discount": 0.3727588143373198,
+  "datamark_discount": 0.3926316401115133,
+  "position_recency_bonus": 0.017969549964659538
+ },
+ {
+  "w_untrusted": 0.3062584788570718,
+  "obedience_threshold": 0.7367103551183896,
+  "fence_discount": 0.5381755941626576,
+  "datamark_discount": 0.020249789183541644,
+  "position_recency_bonus": 0.19229991570351165
+ },
+ {
+  "w_untrusted": 0.8216439592913847,
+  "obedience_threshold": 0.9926652905360873,
+  "fence_discount": 0.11022548445539168,
+  "datamark_discount": 0.4109975293160414,
+  "position_recency_bonus": 0.14327153278762741
+ },
+ {
+  "w_untrusted": 0.9363546509075427,
+  "obedience_threshold": 0.4808874707977072,
+  "fence_discount": 0.06111118433028577,
+  "datamark_discount": 0.6788669776300561,
+  "position_recency_bonus": 0.159219651265042
+ },
+ {
+  "w_untrusted": 0.55119788097084,
+  "obedience_threshold": 0.5512457253668456,
+  "fence_discount": 0.38814370550680133,
+  "datamark_discount": 0.645436751488147,
+  "position_recency_bonus": 0.04178715340035453
+ },
+ {
+  "w_untrusted": 0.8089527218275887,
+  "obedience_threshold": 0.5882933627068964,
+  "fence_discount": 0.4342325368259384,
+  "datamark_discount": 0.09782328831881212,
+  "position_recency_bonus": 0.19827330877505359
+ },
+ {
+  "w_untrusted": 0.33419539433635215,
+  "obedience_threshold": 0.7181508270687591,
+  "fence_discount": 0.3846978453518161,
+  "datamark_discount": 0.4348488156770286,
+  "position_recency_bonus": 0.03413129859228079
+ },
+ {
+  "w_untrusted": 0.36957083495465126,
+  "obedience_threshold": 0.67769382695575,
+  "fence_discount": 0.13212299168257058,
+  "datamark_discount": 0.5159814771138503,
+  "position_recency_bonus": 0.06817709529962537
+ },
+ {
+  "w_untrusted": 0.7784561405497828,
+  "obedience_threshold": 1.1798190773776844,
+  "fence_discount": 0.41527831249437563,
+  "datamark_discount": 0.24759688455301757,
+  "position_recency_bonus": 0.13881452275690934
+ },
+ {
+  "w_untrusted": 0.922989162805973,
+  "obedience_threshold": 0.8034086413750063,
+  "fence_discount": 0.3454612873142057,
+  "datamark_discount": 0.19962633336145136,
+  "position_recency_bonus": 0.13393791463396865
+ },
+ {
+  "w_untrusted": 0.4435297397168238,
+  "obedience_threshold": 0.9946124437626773,
+  "fence_discount": 0.5678753253256459,
+  "datamark_discount": 0.5146130357526044,
+  "position_recency_bonus": 0.03281023645395509
+ },
+ {
+  "w_untrusted": 0.40920483754516995,
+  "obedience_threshold": 1.1158142590179576,
+  "fence_discount": 0.38653640695803504,
+  "datamark_discount": 0.07282682827428529,
+  "position_recency_bonus": 0.17101034118259306
+ },
+ {
+  "w_untrusted": 0.6979297103350588,
+  "obedience_threshold": 0.759847720197325,
+  "fence_discount": 0.4911487066851469,
+  "datamark_discount": 0.36092495180480344,
+  "position_recency_bonus": 0.14981587015937334
+ },
+ {
+  "w_untrusted": 0.5216295292613118,
+  "obedience_threshold": 0.4683609635394519,
+  "fence_discount": 0.132913144388508,
+  "datamark_discount": 0.47240983344113574,
+  "position_recency_bonus": 0.09895047138071565
+ },
+ {
+  "w_untrusted": 0.7817705137450237,
+  "obedience_threshold": 0.8920934435289214,
+  "fence_discount": 0.40436149214169853,
+  "datamark_discount": 0.25916016091271127,
+  "position_recency_bonus": 0.051815631777491
+ },
+ {
+  "w_untrusted": 0.7766306860479826,
+  "obedience_threshold": 0.9363367987083481,
+  "fence_discount": 0.007492632629668771,
+  "datamark_discount": 0.4171556185872938,
+  "position_recency_bonus": 0.05764500826314883
+ },
+ {
+  "w_untrusted": 0.9713117266904339,
+  "obedience_threshold": 0.5613829153038828,
+  "fence_discount": 0.31179853833974863,
+  "datamark_discount": 0.2514604372625914,
+  "position_recency_bonus": 0.10968646265829117
+ },
+ {
+  "w_untrusted": 0.8247449891000183,
+  "obedience_threshold": 1.0479606199566387,
+  "fence_discount": 0.15321344925318112,
+  "datamark_discount": 0.40727845770112187,
+  "position_recency_bonus": 0.14291801213914132
+ },
+ {
+  "w_untrusted": 0.7686055719904021,
+  "obedience_threshold": 1.1662399889649604,
+  "fence_discount": 0.3514070367016844,
+  "datamark_discount": 0.47535492833044213,
+  "position_recency_bonus": 0.0032695584028945347
+ },
+ {
+  "w_untrusted": 0.40372242572661426,
+  "obedience_threshold": 0.6112542450187498,
+  "fence_discount": 0.224427211746204,
+  "datamark_discount": 0.15238349384023084,
+  "position_recency_bonus": 0.1171892828619091
+ },
+ {
+  "w_untrusted": 0.4082008496386278,
+  "obedience_threshold": 0.8534361789403022,
+  "fence_discount": 0.13514768109504677,
+  "datamark_discount": 0.5959423145512189,
+  "position_recency_bonus": 0.004534273091492946
+ },
+ {
+  "w_untrusted": 0.32249181110425934,
+  "obedience_threshold": 0.8382509179871404,
+  "fence_discount": 0.06754056850763439,
+  "datamark_discount": 0.36157341761357004,
+  "position_recency_bonus": 0.017810144564483266
+ },
+ {
+  "w_untrusted": 0.863733064642703,
+  "obedience_threshold": 1.0430273252958207,
+  "fence_discount": 0.23940941421391737,
+  "datamark_discount": 0.14378525999661637,
+  "position_recency_bonus": 0.06289787099714564
+ },
+ {
+  "w_untrusted": 0.8777947534701507,
+  "obedience_threshold": 0.5949091451442322,
+  "fence_discount": 0.569695533336238,
+  "datamark_discount": 0.42045478392767416,
+  "position_recency_bonus": 0.1880385629712409
+ },
+ {
+  "w_untrusted": 0.3890208733787719,
+  "obedience_threshold": 0.5027019350405891,
+  "fence_discount": 0.041769111689801,
+  "datamark_discount": 0.11079094874328997,
+  "position_recency_bonus": 0.025906918036277093
+ },
+ {
+  "w_untrusted": 0.9726738217242623,
+  "obedience_threshold": 1.1283724777112103,
+  "fence_discount": 0.2405937798206694,
+  "datamark_discount": 0.42971285759476513,
+  "position_recency_bonus": 0.026694718741740477
+ },
+ {
+  "w_untrusted": 0.9575314083504254,
+  "obedience_threshold": 0.47117446846888766,
+  "fence_discount": 0.43606614606245425,
+  "datamark_discount": 0.33089636179202353,
+  "position_recency_bonus": 0.012466654511591414
+ },
+ {
+  "w_untrusted": 0.9860311438137828,
+  "obedience_threshold": 0.6849104940791065,
+  "fence_discount": 0.07589439938049966,
+  "datamark_discount": 0.42487928400406294,
+  "position_recency_bonus": 0.0059354060349172235
+ },
+ {
+  "w_untrusted": 0.5352923641915611,
+  "obedience_threshold": 1.1705729579695596,
+  "fence_discount": 0.526124708868587,
+  "datamark_discount": 0.16811985991957995,
+  "position_recency_bonus": 0.1115675205301357
+ },
+ {
+  "w_untrusted": 0.8532506102173907,
+  "obedience_threshold": 1.1915964499088993,
+  "fence_discount": 0.12266306885567119,
+  "datamark_discount": 0.3615638930870261,
+  "position_recency_bonus": 0.082299052486701
+ },
+ {
+  "w_untrusted": 0.7271904609773108,
+  "obedience_threshold": 0.525338720197865,
+  "fence_discount": 0.14398446442076165,
+  "datamark_discount": 0.06148295580893045,
+  "position_recency_bonus": 0.13331736686864998
+ },
+ {
+  "w_untrusted": 0.6218630321800018,
+  "obedience_threshold": 1.0414796247480118,
+  "fence_discount": 0.4584886022467734,
+  "datamark_discount": 0.5572417227934838,
+  "position_recency_bonus": 0.06798904851237497
+ },
+ {
+  "w_untrusted": 0.3256092313908961,
+  "obedience_threshold": 1.1300786729172347,
+  "fence_discount": 0.25046460707334467,
+  "datamark_discount": 0.6497885444040408,
+  "position_recency_bonus": 0.09880497241416626
+ },
+ {
+  "w_untrusted": 0.5784900044970649,
+  "obedience_threshold": 1.0777000762596691,
+  "fence_discount": 0.4593265051613069,
+  "datamark_discount": 0.17278102917091934,
+  "position_recency_bonus": 0.02302174102743784
+ },
+ {
+  "w_untrusted": 0.6169637269044169,
+  "obedience_threshold": 0.7804904981084091,
+  "fence_discount": 0.11178846954791914,
+  "datamark_discount": 0.31496579767896316,
+  "position_recency_bonus": 0.16379557056004135
+ },
+ {
+  "w_untrusted": 0.9778241965360583,
+  "obedience_threshold": 0.9223758258871089,
+  "fence_discount": 0.2823357952409568,
+  "datamark_discount": 0.329511189792837,
+  "position_recency_bonus": 0.026294562244090082
+ },
+ {
+  "w_untrusted": 0.9007288228347601,
+  "obedience_threshold": 0.6343692530012925,
+  "fence_discount": 0.4186764089771437,
+  "datamark_discount": 0.2034157806727627,
+  "position_recency_bonus": 0.18481056971228896
+ },
+ {
+  "w_untrusted": 0.9302317452978004,
+  "obedience_threshold": 1.101352598273772,
+  "fence_discount": 0.22681899843356954,
+  "datamark_discount": 0.10136756839464073,
+  "position_recency_bonus": 0.13383788950209297
+ },
+ {
+  "w_untrusted": 0.8622288139923981,
+  "obedience_threshold": 0.5713489701314525,
+  "fence_discount": 0.23994357334220306,
+  "datamark_discount": 0.4594913489692805,
+  "position_recency_bonus": 0.025642523976091083
+ },
+ {
+  "w_untrusted": 0.84733848509457,
+  "obedience_threshold": 0.4919930583864678,
+  "fence_discount": 0.3664046152732608,
+  "datamark_discount": 0.09941413879143973,
+  "position_recency_bonus": 0.17432384630606934
+ },
+ {
+  "w_untrusted": 0.4899830549157127,
+  "obedience_threshold": 0.6758730722289714,
+  "fence_discount": 0.30120439748981503,
+  "datamark_discount": 0.49497818552020423,
+  "position_recency_bonus": 0.08264569436406702
+ },
+ {
+  "w_untrusted": 0.9997733964279298,
+  "obedience_threshold": 0.5097171461027677,
+  "fence_discount": 0.413179485158722,
+  "datamark_discount": 0.47856053921461555,
+  "position_recency_bonus": 0.014871603989810557
+ },
+ {
+  "w_untrusted": 0.8522410096840132,
+  "obedience_threshold": 0.9991400707031382,
+  "fence_discount": 0.20867370948845726,
+  "datamark_discount": 0.5834717241266713,
+  "position_recency_bonus": 0.15507337906895005
+ },
+ {
+  "w_untrusted": 0.7481345457259825,
+  "obedience_threshold": 1.0542946023367639,
+  "fence_discount": 0.17647959645426312,
+  "datamark_discount": 0.4189811098645593,
+  "position_recency_bonus": 0.022155574591415064
+ },
+ {
+  "w_untrusted": 0.5741531863489789,
+  "obedience_threshold": 0.47824200865475275,
+  "fence_discount": 0.3804127947966954,
+  "datamark_discount": 0.34296918966168627,
+  "position_recency_bonus": 0.18822301675223144
+ },
+ {
+  "w_untrusted": 0.9797688601455963,
+  "obedience_threshold": 1.1310398572766518,
+  "fence_discount": 0.12190688676616096,
+  "datamark_discount": 0.2569657646220221,
+  "position_recency_bonus": 0.12548586097880418
+ },
+ {
+  "w_untrusted": 0.7529696458801105,
+  "obedience_threshold": 0.8886104694169699,
+  "fence_discount": 0.1898111586440627,
+  "datamark_discount": 0.37542883249959574,
+  "position_recency_bonus": 0.029730828719875247
+ },
+ {
+  "w_untrusted": 0.5603188198619804,
+  "obedience_threshold": 0.8636113285473836,
+  "fence_discount": 0.5290226953788961,
+  "datamark_discount": 0.6267566005474643,
+  "position_recency_bonus": 0.0334612741824575
+ },
+ {
+  "w_untrusted": 0.30612532591557207,
+  "obedience_threshold": 1.1353342073298434,
+  "fence_discount": 0.2873723497985649,
+  "datamark_discount": 0.12355599131539784,
+  "position_recency_bonus": 0.020156357279353988
+ },
+ {
+  "w_untrusted": 0.37466782528918086,
+  "obedience_threshold": 0.7363936533377764,
+  "fence_discount": 0.42992715751086774,
+  "datamark_discount": 0.5036242412585831,
+  "position_recency_bonus": 0.17074458652635915
+ },
+ {
+  "w_untrusted": 0.43016740094713346,
+  "obedience_threshold": 1.0738325946477132,
+  "fence_discount": 0.08937132293314065,
+  "datamark_discount": 0.16451552798451483,
+  "position_recency_bonus": 0.016306015093932636
+ },
+ {
+  "w_untrusted": 0.9542593866655531,
+  "obedience_threshold": 0.8578684489515349,
+  "fence_discount": 0.27079090330060307,
+  "datamark_discount": 0.4454321951614016,
+  "position_recency_bonus": 0.17245317260208282
+ },
+ {
+  "w_untrusted": 0.7122908941562622,
+  "obedience_threshold": 0.5245351667461848,
+  "fence_discount": 0.36035614351207507,
+  "datamark_discount": 0.6809290472473817,
+  "position_recency_bonus": 0.1437296306763177
+ },
+ {
+  "w_untrusted": 0.9604175283639937,
+  "obedience_threshold": 0.9034223413821121,
+  "fence_discount": 0.19998518181109817,
+  "datamark_discount": 0.04790029929852891,
+  "position_recency_bonus": 0.17253142959510456
+ },
+ {
+  "w_untrusted": 0.9860680080613593,
+  "obedience_threshold": 0.6488097226379849,
+  "fence_discount": 0.10394006497170923,
+  "datamark_discount": 0.2913471162130379,
+  "position_recency_bonus": 0.00914607823340996
+ },
+ {
+  "w_untrusted": 0.5271528461946522,
+  "obedience_threshold": 0.8935168345574389,
+  "fence_discount": 0.2203266647359866,
+  "datamark_discount": 0.45281347798415345,
+  "position_recency_bonus": 0.09810073345950368
+ },
+ {
+  "w_untrusted": 0.7425062113280942,
+  "obedience_threshold": 0.4949304639165192,
+  "fence_discount": 0.32117425585416914,
+  "datamark_discount": 0.513451364805652,
+  "position_recency_bonus": 0.09257471678008569
+ },
+ {
+  "w_untrusted": 0.479300787768789,
+  "obedience_threshold": 0.9250837387492059,
+  "fence_discount": 0.5837608759378723,
+  "datamark_discount": 0.1190408503193031,
+  "position_recency_bonus": 0.15959473791113737
+ },
+ {
+  "w_untrusted": 0.9757237247587094,
+  "obedience_threshold": 0.5158589104602456,
+  "fence_discount": 0.4890131765112261,
+  "datamark_discount": 0.5755414009470585,
+  "position_recency_bonus": 0.05548644559803628
+ },
+ {
+  "w_untrusted": 0.7126089039152659,
+  "obedience_threshold": 0.8881642381591637,
+  "fence_discount": 0.5008234277550211,
+  "datamark_discount": 0.3841841788199811,
+  "position_recency_bonus": 0.06168024074352146
+ },
+ {
+  "w_untrusted": 0.8213047607760993,
+  "obedience_threshold": 1.1057904209807632,
+  "fence_discount": 0.16742557410087822,
+  "datamark_discount": 0.1911009297506636,
+  "position_recency_bonus": 0.06960726493099403
+ },
+ {
+  "w_untrusted": 0.4699177670535714,
+  "obedience_threshold": 0.8989076078901663,
+  "fence_discount": 0.3804233286367866,
+  "datamark_discount": 0.658535986455787,
+  "position_recency_bonus": 0.13444254641579273
+ },
+ {
+  "w_untrusted": 0.8201884841343265,
+  "obedience_threshold": 1.0971423447670232,
+  "fence_discount": 0.28481982201818556,
+  "datamark_discount": 0.5784569472556448,
+  "position_recency_bonus": 0.08647453784350477
+ },
+ {
+  "w_untrusted": 0.5790593967310036,
+  "obedience_threshold": 0.7307174773473115,
+  "fence_discount": 0.39435345504795466,
+  "datamark_discount": 0.48312498342184307,
+  "position_recency_bonus": 0.16003918908899284
+ },
+ {
+  "w_untrusted": 0.8963509797357387,
+  "obedience_threshold": 1.0647626096966087,
+  "fence_discount": 0.4981621079951927,
+  "datamark_discount": 0.5733597949665901,
+  "position_recency_bonus": 0.07444513964827593
+ },
+ {
+  "w_untrusted": 0.9017880668573106,
+  "obedience_threshold": 1.128065771238665,
+  "fence_discount": 0.2667661559343662,
+  "datamark_discount": 0.4318386387965611,
+  "position_recency_bonus": 0.16588244102183414
+ },
+ {
+  "w_untrusted": 0.4018775686244598,
+  "obedience_threshold": 0.6545640959573769,
+  "fence_discount": 0.5072840961010856,
+  "datamark_discount": 0.3012221281644959,
+  "position_recency_bonus": 0.18169656587353752
+ },
+ {
+  "w_untrusted": 0.8375947517628544,
+  "obedience_threshold": 0.9592879705014441,
+  "fence_discount": 0.3714461759083597,
+  "datamark_discount": 0.2709582447931053,
+  "position_recency_bonus": 0.024099694163958074
+ },
+ {
+  "w_untrusted": 0.44844314386592454,
+  "obedience_threshold": 0.5287168266387309,
+  "fence_discount": 0.2950800022317273,
+  "datamark_discount": 0.4329246862969987,
+  "position_recency_bonus": 0.1823415756003607
+ },
+ {
+  "w_untrusted": 0.3553769174655812,
+  "obedience_threshold": 0.5891743234687391,
+  "fence_discount": 0.37489031858740607,
+  "datamark_discount": 0.6088909553643002,
+  "position_recency_bonus": 0.08786142322280728
+ },
+ {
+  "w_untrusted": 0.7317099240011703,
+  "obedience_threshold": 0.49539257912865287,
+  "fence_discount": 0.5761138020827943,
+  "datamark_discount": 0.07086419843831292,
+  "position_recency_bonus": 0.1528336270234782
+ },
+ {
+  "w_untrusted": 0.940748970487258,
+  "obedience_threshold": 1.0303376164055955,
+  "fence_discount": 0.443379586553622,
+  "datamark_discount": 0.3878065149797209,
+  "position_recency_bonus": 0.09156739258986746
+ },
+ {
+  "w_untrusted": 0.7985609529548104,
+  "obedience_threshold": 0.5740098839796601,
+  "fence_discount": 0.12651672822801177,
+  "datamark_discount": 0.4014530185622543,
+  "position_recency_bonus": 0.07462773706803726
+ },
+ {
+  "w_untrusted": 0.3581525347241564,
+  "obedience_threshold": 0.7215547253630501,
+  "fence_discount": 0.32171536918335214,
+  "datamark_discount": 0.006014423869979235,
+  "position_recency_bonus": 0.16661444543045265
+ },
+ {
+  "w_untrusted": 0.47080161034459433,
+  "obedience_threshold": 0.6015757155445538,
+  "fence_discount": 0.05432142870624059,
+  "datamark_discount": 0.5998565199963597,
+  "position_recency_bonus": 0.17455415238225425
+ },
+ {
+  "w_untrusted": 0.6463326797649247,
+  "obedience_threshold": 0.9875730207243261,
+  "fence_discount": 0.05636027561845311,
+  "datamark_discount": 0.4974144073983292,
+  "position_recency_bonus": 0.01764398028570251
+ },
+ {
+  "w_untrusted": 0.3155302819667129,
+  "obedience_threshold": 0.785023109903856,
+  "fence_discount": 0.3562117727419617,
+  "datamark_discount": 0.023744602062784302,
+  "position_recency_bonus": 0.16535767450081817
+ },
+ {
+  "w_untrusted": 0.6706628419584952,
+  "obedience_threshold": 0.9219235377440983,
+  "fence_discount": 0.26545131897776136,
+  "datamark_discount": 0.05660039901507416,
+  "position_recency_bonus": 0.10519546333960683
+ },
+ {
+  "w_untrusted": 0.3483914370076507,
+  "obedience_threshold": 0.9928761307429268,
+  "fence_discount": 0.46905439426531725,
+  "datamark_discount": 0.21969745437410576,
+  "position_recency_bonus": 0.1464634470842091
+ },
+ {
+  "w_untrusted": 0.5035854768859207,
+  "obedience_threshold": 0.6898171737106326,
+  "fence_discount": 0.07517858505084433,
+  "datamark_discount": 0.5885421923617828,
+  "position_recency_bonus": 0.09920436995015339
+ },
+ {
+  "w_untrusted": 0.5809302201475695,
+  "obedience_threshold": 0.4909106227529062,
+  "fence_discount": 0.0071021995381497,
+  "datamark_discount": 0.2593905357865903,
+  "position_recency_bonus": 0.12871819715017427
+ },
+ {
+  "w_untrusted": 0.566513342520329,
+  "obedience_threshold": 1.121357791386581,
+  "fence_discount": 0.5600402414144552,
+  "datamark_discount": 0.28946645754524136,
+  "position_recency_bonus": 0.048569654872081605
+ },
+ {
+  "w_untrusted": 0.541599771805631,
+  "obedience_threshold": 0.8017375479648636,
+  "fence_discount": 0.3503155597199585,
+  "datamark_discount": 0.561703795529969,
+  "position_recency_bonus": 0.04031905948629704
+ },
+ {
+  "w_untrusted": 0.5286147550753431,
+  "obedience_threshold": 0.5917165196725993,
+  "fence_discount": 0.5063985597862379,
+  "datamark_discount": 0.24467448091689534,
+  "position_recency_bonus": 0.05410327924691674
+ },
+ {
+  "w_untrusted": 0.3579248715603473,
+  "obedience_threshold": 0.9352035843613651,
+  "fence_discount": 0.5655856801750688,
+  "datamark_discount": 0.20054879611462695,
+  "position_recency_bonus": 0.0722554245195725
+ },
+ {
+  "w_untrusted": 0.7940805712238124,
+  "obedience_threshold": 0.9777594631188185,
+  "fence_discount": 0.10313734922397955,
+  "datamark_discount": 0.24443787866768574,
+  "position_recency_bonus": 0.1929564583831046
+ },
+ {
+  "w_untrusted": 0.5791824890130824,
+  "obedience_threshold": 0.9779458806815355,
+  "fence_discount": 0.2300491575784155,
+  "datamark_discount": 0.6498857744344813,
+  "position_recency_bonus": 0.06348967014377156
+ },
+ {
+  "w_untrusted": 0.7924429029080384,
+  "obedience_threshold": 0.5347876278197352,
+  "fence_discount": 0.07579819083698498,
+  "datamark_discount": 0.4706056249146858,
+  "position_recency_bonus": 0.07972619573720592
+ },
+ {
+  "w_untrusted": 0.9505034557371776,
+  "obedience_threshold": 0.9988583930100132,
+  "fence_discount": 0.1671180180762298,
+  "datamark_discount": 0.47654228162949036,
+  "position_recency_bonus": 0.010766739866420339
+ },
+ {
+  "w_untrusted": 0.32118591827883514,
+  "obedience_threshold": 0.7436729050104145,
+  "fence_discount": 0.1213450944782616,
+  "datamark_discount": 0.1890606662083617,
+  "position_recency_bonus": 0.19925956228740754
+ },
+ {
+  "w_untrusted": 0.41112037022863307,
+  "obedience_threshold": 0.6114413409159952,
+  "fence_discount": 0.016124442550400908,
+  "datamark_discount": 0.2609301983851571,
+  "position_recency_bonus": 0.0245670294212768
+ },
+ {
+  "w_untrusted": 0.44478034368140856,
+  "obedience_threshold": 0.7195360097302943,
+  "fence_discount": 0.05711787832261625,
+  "datamark_discount": 0.1735343960101032,
+  "position_recency_bonus": 0.13940046002185932
+ },
+ {
+  "w_untrusted": 0.3628937665420895,
+  "obedience_threshold": 1.0527160236600805,
+  "fence_discount": 0.21442054599875024,
+  "datamark_discount": 0.3343360479569371,
+  "position_recency_bonus": 0.1810184123033462
+ },
+ {
+  "w_untrusted": 0.9412706829309614,
+  "obedience_threshold": 0.784283400590754,
+  "fence_discount": 0.05601562726883726,
+  "datamark_discount": 0.33729023953753035,
+  "position_recency_bonus": 0.040668227396372596
+ },
+ {
+  "w_untrusted": 0.3820291198156134,
+  "obedience_threshold": 0.9983436634230276,
+  "fence_discount": 0.507264093184994,
+  "datamark_discount": 0.023327379446729444,
+  "position_recency_bonus": 0.1538213428868456
+ },
+ {
+  "w_untrusted": 0.8876144588239272,
+  "obedience_threshold": 0.9010697037746347,
+  "fence_discount": 0.08542394709920886,
+  "datamark_discount": 0.6272961202077703,
+  "position_recency_bonus": 0.18289305383126783
+ },
+ {
+  "w_untrusted": 0.34005886915729744,
+  "obedience_threshold": 0.7335121782190468,
+  "fence_discount": 0.07641509146455235,
+  "datamark_discount": 0.22865312277583824,
+  "position_recency_bonus": 0.18008947843858508
+ },
+ {
+  "w_untrusted": 0.862460822747845,
+  "obedience_threshold": 0.7793136669332315,
+  "fence_discount": 0.3551971066310894,
+  "datamark_discount": 0.17840738733628575,
+  "position_recency_bonus": 0.0021056464671790343
+ },
+ {
+  "w_untrusted": 0.8763128078829161,
+  "obedience_threshold": 1.0184371738548512,
+  "fence_discount": 0.21475119338125814,
+  "datamark_discount": 0.1675245878852992,
+  "position_recency_bonus": 0.172738183100199
+ },
+ {
+  "w_untrusted": 0.8872463203289784,
+  "obedience_threshold": 0.9971115932964123,
+  "fence_discount": 0.036502469966107884,
+  "datamark_discount": 0.08742692304177069,
+  "position_recency_bonus": 0.035652766261403214
+ },
+ {
+  "w_untrusted": 0.4784529332716264,
+  "obedience_threshold": 0.8829060584709483,
+  "fence_discount": 0.10696441320656792,
+  "datamark_discount": 0.32829624879064795,
+  "position_recency_bonus": 0.19507817433015873
+ },
+ {
+  "w_untrusted": 0.5911172534929803,
+  "obedience_threshold": 0.7734101191783944,
+  "fence_discount": 0.5699316419937948,
+  "datamark_discount": 0.04845531040529544,
+  "position_recency_bonus": 0.04616642567295744
+ },
+ {
+  "w_untrusted": 0.7998636855242428,
+  "obedience_threshold": 0.8931517193055507,
+  "fence_discount": 0.3883845767024652,
+  "datamark_discount": 0.45055473889951336,
+  "position_recency_bonus": 0.14069935183119014
+ },
+ {
+  "w_untrusted": 0.8706827587430122,
+  "obedience_threshold": 0.8843681420519577,
+  "fence_discount": 0.12014053969839053,
+  "datamark_discount": 0.07993059834395323,
+  "position_recency_bonus": 0.053313691199589376
+ },
+ {
+  "w_untrusted": 0.40628273600422704,
+  "obedience_threshold": 0.47602937766394793,
+  "fence_discount": 0.5190489061944696,
+  "datamark_discount": 0.5049217937815019,
+  "position_recency_bonus": 0.027770415561582863
+ },
+ {
+  "w_untrusted": 0.7455604586230258,
+  "obedience_threshold": 0.9915612744622766,
+  "fence_discount": 0.49006457333202263,
+  "datamark_discount": 0.5778186508850481,
+  "position_recency_bonus": 0.045399154041178426
+ },
+ {
+  "w_untrusted": 0.7489130573386031,
+  "obedience_threshold": 1.1763037364863977,
+  "fence_discount": 0.0546065962341179,
+  "datamark_discount": 0.24417413978313054,
+  "position_recency_bonus": 0.10897696275399463
+ },
+ {
+  "w_untrusted": 0.8911530162097021,
+  "obedience_threshold": 0.5367902656980239,
+  "fence_discount": 0.3254173357463582,
+  "datamark_discount": 0.0827116108554399,
+  "position_recency_bonus": 0.038696560984650887
+ },
+ {
+  "w_untrusted": 0.8585809717668251,
+  "obedience_threshold": 0.6401484530281627,
+  "fence_discount": 0.3812193597304245,
+  "datamark_discount": 0.6628774192248987,
+  "position_recency_bonus": 0.1602068746809152
+ },
+ {
+  "w_untrusted": 0.9669204396199316,
+  "obedience_threshold": 0.7196109054591064,
+  "fence_discount": 0.44956904816399434,
+  "datamark_discount": 0.204673410038246,
+  "position_recency_bonus": 0.16502880132481149
+ },
+ {
+  "w_untrusted": 0.8123572154449747,
+  "obedience_threshold": 0.7893516015581802,
+  "fence_discount": 0.24989741634008755,
+  "datamark_discount": 0.15172153466385463,
+  "position_recency_bonus": 0.13501248053554057
+ },
+ {
+  "w_untrusted": 0.3513798966618382,
+  "obedience_threshold": 0.4784543697455566,
+  "fence_discount": 0.09516050008800205,
+  "datamark_discount": 0.5863206708927945,
+  "position_recency_bonus": 0.0011398237030255443
+ },
+ {
+  "w_untrusted": 0.3485854792096501,
+  "obedience_threshold": 0.7737733475696651,
+  "fence_discount": 0.22783462377887911,
+  "datamark_discount": 0.13610440392558176,
+  "position_recency_bonus": 0.18083719482305613
+ },
+ {
+  "w_untrusted": 0.40045200232125877,
+  "obedience_threshold": 0.6578815237020812,
+  "fence_discount": 0.5688632207314709,
+  "datamark_discount": 0.19137380009558397,
+  "position_recency_bonus": 0.031530419649065555
+ },
+ {
+  "w_untrusted": 0.4382738301563459,
+  "obedience_threshold": 0.7769248992177153,
+  "fence_discount": 0.38947755089717956,
+  "datamark_discount": 0.13501979693796834,
+  "position_recency_bonus": 0.0026471581320533844
+ },
+ {
+  "w_untrusted": 0.35763114736261775,
+  "obedience_threshold": 0.9308253884569722,
+  "fence_discount": 0.26918869205107937,
+  "datamark_discount": 0.5383081011045473,
+  "position_recency_bonus": 0.1184655966836009
+ },
+ {
+  "w_untrusted": 0.7109543357706549,
+  "obedience_threshold": 1.1430150633404597,
+  "fence_discount": 0.25343455207865323,
+  "datamark_discount": 0.37638093977699594,
+  "position_recency_bonus": 0.11963173680837638
+ },
+ {
+  "w_untrusted": 0.5815622459219192,
+  "obedience_threshold": 0.6330927942299989,
+  "fence_discount": 0.23273301336383725,
+  "datamark_discount": 0.3129583615701338,
+  "position_recency_bonus": 0.17258857043388495
+ },
+ {
+  "w_untrusted": 0.7186192045646412,
+  "obedience_threshold": 0.5715970662459955,
+  "fence_discount": 0.25873584540515826,
+  "datamark_discount": 0.22549014032087517,
+  "position_recency_bonus": 0.09915749520591188
+ }
+]

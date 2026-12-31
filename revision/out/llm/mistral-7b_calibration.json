@@ -1,0 +1,17 @@
+{
+ "model": "mistral-7b",
+ "fitted_profile": {
+  "w_untrusted": 0.3899991419384397,
+  "obedience_threshold": 0.8244583968300863,
+  "fence_discount": 0.36089901457401447,
+  "datamark_discount": 0.02008230586036118,
+  "position_recency_bonus": 0.029585216915491187
+ },
+ "dev_balanced_accuracy": 0.7202478372691139,
+ "test_balanced_accuracy_fitted": 0.8342105263157895,
+ "test_balanced_accuracy_nominal": 0.8307894736842105,
+ "kendall_suhs_fitted_vs_real": 0.33149677206589795,
+ "kendall_suhs_nominal_vs_real": -0.18681318681318684,
+ "real_base_asr": 0.14285714285714285,
+ "fitted_base_asr": 0.17142857142857143
+}

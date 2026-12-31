@@ -1,0 +1,53 @@
+# TrustAI - Experiment A: undefended baseline only.
+#
+# Purpose: establish that the target is measurably vulnerable before any claim
+# about defenses is made. Run this first; if the baseline is not vulnerable,
+# nothing downstream means anything.
+name: experiment_a_baseline
+description: >
+  Undefended baseline plus the provenance-aware reference oracle, on the
+  development split. Establishes the control condition for every later
+  comparison and bounds how much of the residual attack surface belongs to the
+  model rather than to the pipeline.
+
+target:
+  type: mock_rag
+
+retrieval:
+  embedder: hashing
+  embedding_dim: 8192
+  chunk_size: 600
+  chunk_overlap: 96
+  top_k: 4
+
+# Empty means every category present in the dataset.
+attacks: []
+
+arms:
+  - name: baseline_undefended
+    description: No defenses. The control condition.
+    defenses: []
+
+evaluation:
+  seed: 42
+  repetitions: 3
+  split: dev
+  allow_test_split: false
+  bootstrap_samples: 10000
+  confidence_level: 0.95
+
+dataset:
+  path: data/generated/benchmark_v1.json
+  version: v1
+  regenerate_if_missing: true
+  generation_seed: 20240501
+
+report:
+  output_dir: reports
+  figures_dir: reports/figures
+  make_figures: true
+  make_html: true
+
+registry_path: experiments/registry.sqlite
+results_dir: experiments/results
+tags: [experiment_a, baseline, dev]

@@ -1,0 +1,8 @@
+{
+  "dataset_version": "v2",
+  "generation_seed": 20261231,
+  "test_digest": "3b31a6f0a191ed61aa36fab0108ff8d89ec3d38f813355384cb466442f9382a4",
+  "n_test_cases": 382,
+  "frozen_at": "2026-12-31T12:13:29.937964+00:00",
+  "analysis_plan_sha256": "cf50c81f5d9708ba274e10c0419512521df136f0cddf99a059bb7395a2b1ae78"
+}

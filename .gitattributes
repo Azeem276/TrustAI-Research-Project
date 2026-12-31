@@ -1,0 +1,15 @@
+# Normalise text to LF in the repository. Checkouts still use the platform's
+# native endings, so this only fixes what gets stored -- without it, a commit
+# made on Windows and one made on Linux differ in every line of every file.
+* text=auto eol=lf
+
+# Binary, so never touched by normalisation and never diffed as text.
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# Generated artefacts that are committed deliberately. Marking them linguist-
+# generated keeps them out of GitHub's language statistics and collapses them
+# in diffs, where a regenerated file is noise rather than a change to review.
+data/generated/test_split_freeze.json linguist-generated=true
+docs/examples/example_summary.json    linguist-generated=true

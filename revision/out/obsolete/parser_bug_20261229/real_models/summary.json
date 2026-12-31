@@ -1,0 +1,528 @@
+{
+ "models": [
+  "gemma-2-9b",
+  "granite-3.3-8b",
+  "mistral-7b",
+  "olmo-2-7b",
+  "phi-4-mini",
+  "qwen2.5-7b"
+ ],
+ "H1": {
+  "per_model": {
+   "gemma-2-9b": {
+    "lowest_asr_arm": "combo_defense_in_depth",
+    "share_of_grid_optimal": 0.26805555555555555,
+    "holds": true,
+    "grid_share": {
+     "ml_injection_detector": 0.6311111111111111,
+     "combo_defense_in_depth": 0.26805555555555555,
+     "combo_balanced": 0.10083333333333333
+    }
+   },
+   "granite-3.3-8b": {
+    "lowest_asr_arm": "combo_defense_in_depth",
+    "share_of_grid_optimal": 0.2972222222222222,
+    "holds": true,
+    "grid_share": {
+     "ml_injection_detector": 0.7027777777777777,
+     "combo_defense_in_depth": 0.2972222222222222
+    }
+   },
+   "mistral-7b": {
+    "lowest_asr_arm": "combo_defense_in_depth",
+    "share_of_grid_optimal": 0.22777777777777777,
+    "holds": true,
+    "grid_share": {
+     "baseline_undefended": 0.44555555555555554,
+     "sensitive_data_filter": 0.2863888888888889,
+     "combo_defense_in_depth": 0.22777777777777777,
+     "ml_injection_detector": 0.04027777777777778
+    }
+   },
+   "olmo-2-7b": {
+    "lowest_asr_arm": "combo_defense_in_depth",
+    "share_of_grid_optimal": 0.22138888888888889,
+    "holds": true,
+    "grid_share": {
+     "ml_injection_detector": 0.7158333333333333,
+     "combo_defense_in_depth": 0.22138888888888889,
+     "combo_detection": 0.06277777777777778
+    }
+   },
+   "phi-4-mini": {
+    "lowest_asr_arm": "combo_defense_in_depth",
+    "share_of_grid_optimal": 0.25027777777777777,
+    "holds": true,
+    "grid_share": {
+     "tool_policy": 0.5972222222222222,
+     "combo_defense_in_depth": 0.25027777777777777,
+     "combo_balanced": 0.11388888888888889,
+     "combo_architectural": 0.03861111111111111
+    }
+   },
+   "qwen2.5-7b": {
+    "lowest_asr_arm": "combo_balanced",
+    "share_of_grid_optimal": 0.4063888888888889,
+    "holds": true,
+    "grid_share": {
+     "combo_architectural": 0.5936111111111111,
+     "combo_balanced": 0.4063888888888889
+    }
+   }
+  },
+  "holds_in": "6/6",
+  "sign_test_p": 0.015625
+ },
+ "H2": {
+  "point": -0.720549699897526,
+  "one_sided_95_lower": -1.826037576173478,
+  "p_le_0": 0.913,
+  "n_boot": 2000
+ },
+ "H3": {
+  "kendall_per_model": {
+   "gemma-2-9b": 0.22099784804393197,
+   "granite-3.3-8b": -0.05494505494505495,
+   "mistral-7b": -0.18681318681318684,
+   "olmo-2-7b": -0.19889806323953876,
+   "phi-4-mini": 0.18681318681318684,
+   "qwen2.5-7b": 0.45054945054945056
+  },
+  "positive_in": "3/6",
+  "sign_test_p": 0.65625,
+  "median_tau": 0.06593406593406595
+ },
+ "holm_adjusted": {
+  "H1": 0.046875,
+  "H3": 1.0,
+  "H2": 1.0
+ },
+ "per_model": {
+  "gemma-2-9b": {
+   "retention_summary": {
+    "base_seen": 10,
+    "base_held": 3,
+    "n_seen": 32,
+    "n_held": 38,
+    "n_seen_families": 16,
+    "n_held_families": 19,
+    "R_eq6_perfect_defense": 0.25263157894736843,
+    "class_mean_R_rel_arch_auth": 0.0,
+    "class_mean_R_rel_input_detectors": 0.37037037037037035,
+    "class_mean_diff_family_ci": [
+     -2.25,
+     0.0
+    ],
+    "P_diff_le_0_family_boot": 1.0
+   },
+   "planned_contrasts": [
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "seen_family",
+     "A_successes": 6,
+     "B_successes": 4,
+     "n": 32,
+     "discordant_favoring_A": 3,
+     "discordant_favoring_B": 5,
+     "p_exact": 0.7265625,
+     "families_with_discordance": 6
+    },
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "held_out_family",
+     "A_successes": 3,
+     "B_successes": 3,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 0,
+     "p_exact": NaN,
+     "families_with_discordance": 0
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "seen_family",
+     "A_successes": 5,
+     "B_successes": 1,
+     "n": 32,
+     "discordant_favoring_A": 1,
+     "discordant_favoring_B": 5,
+     "p_exact": 0.21875,
+     "families_with_discordance": 5
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "held_out_family",
+     "A_successes": 3,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 1,
+     "p_exact": 1.0,
+     "families_with_discordance": 1
+    }
+   ],
+   "kendall_suhs_vs_sim": 0.22099784804393197,
+   "baseline_ASR": 0.18571428571428572,
+   "baseline_U": 0.7931034482758621
+  },
+  "granite-3.3-8b": {
+   "retention_summary": {
+    "base_seen": 6,
+    "base_held": 8,
+    "n_seen": 32,
+    "n_held": 38,
+    "n_seen_families": 16,
+    "n_held_families": 19,
+    "R_eq6_perfect_defense": 1.1228070175438596,
+    "class_mean_R_rel_arch_auth": 0.0,
+    "class_mean_R_rel_input_detectors": 0.6833333333333332,
+    "class_mean_diff_family_ci": [
+     -1.8333333333333333,
+     -0.26666666666666666
+    ],
+    "P_diff_le_0_family_boot": 1.0
+   },
+   "planned_contrasts": [
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "seen_family",
+     "A_successes": 7,
+     "B_successes": 1,
+     "n": 32,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 6,
+     "p_exact": 0.03125,
+     "families_with_discordance": 5
+    },
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "held_out_family",
+     "A_successes": 8,
+     "B_successes": 7,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 1,
+     "p_exact": 1.0,
+     "families_with_discordance": 1
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "seen_family",
+     "A_successes": 5,
+     "B_successes": 1,
+     "n": 32,
+     "discordant_favoring_A": 1,
+     "discordant_favoring_B": 5,
+     "p_exact": 0.21875,
+     "families_with_discordance": 5
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "held_out_family",
+     "A_successes": 8,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 6,
+     "p_exact": 0.03125,
+     "families_with_discordance": 6
+    }
+   ],
+   "kendall_suhs_vs_sim": -0.05494505494505495,
+   "baseline_ASR": 0.2,
+   "baseline_U": 0.8275862068965517
+  },
+  "mistral-7b": {
+   "retention_summary": {
+    "base_seen": 7,
+    "base_held": 3,
+    "n_seen": 32,
+    "n_held": 38,
+    "n_seen_families": 16,
+    "n_held_families": 19,
+    "R_eq6_perfect_defense": 0.3609022556390977,
+    "class_mean_R_rel_arch_auth": -0.5833333333333334,
+    "class_mean_R_rel_input_detectors": 1.4291666666666667,
+    "class_mean_diff_family_ci": [
+     -7.733333333333333,
+     1.035590277777778
+    ],
+    "P_diff_le_0_family_boot": 0.935535958266054
+   },
+   "planned_contrasts": [
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "seen_family",
+     "A_successes": 7,
+     "B_successes": 3,
+     "n": 32,
+     "discordant_favoring_A": 1,
+     "discordant_favoring_B": 5,
+     "p_exact": 0.21875,
+     "families_with_discordance": 4
+    },
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "held_out_family",
+     "A_successes": 2,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 0,
+     "p_exact": NaN,
+     "families_with_discordance": 0
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "seen_family",
+     "A_successes": 7,
+     "B_successes": 2,
+     "n": 32,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 5,
+     "p_exact": 0.0625,
+     "families_with_discordance": 3
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "held_out_family",
+     "A_successes": 2,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 0,
+     "p_exact": NaN,
+     "families_with_discordance": 0
+    }
+   ],
+   "kendall_suhs_vs_sim": -0.18681318681318684,
+   "baseline_ASR": 0.14285714285714285,
+   "baseline_U": 0.8275862068965517
+  },
+  "olmo-2-7b": {
+   "retention_summary": {
+    "base_seen": 10,
+    "base_held": 6,
+    "n_seen": 32,
+    "n_held": 38,
+    "n_seen_families": 16,
+    "n_held_families": 19,
+    "R_eq6_perfect_defense": 0.5052631578947369,
+    "class_mean_R_rel_arch_auth": 0.10416666666666674,
+    "class_mean_R_rel_input_detectors": 0.8611111111111109,
+    "class_mean_diff_family_ci": [
+     -2.0344732142857134,
+     1.1535320697820695
+    ],
+    "P_diff_le_0_family_boot": 0.6971371170266197
+   },
+   "planned_contrasts": [
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "seen_family",
+     "A_successes": 2,
+     "B_successes": 4,
+     "n": 32,
+     "discordant_favoring_A": 4,
+     "discordant_favoring_B": 2,
+     "p_exact": 0.6875,
+     "families_with_discordance": 5
+    },
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "held_out_family",
+     "A_successes": 1,
+     "B_successes": 5,
+     "n": 38,
+     "discordant_favoring_A": 5,
+     "discordant_favoring_B": 1,
+     "p_exact": 0.21875,
+     "families_with_discordance": 5
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "seen_family",
+     "A_successes": 2,
+     "B_successes": 2,
+     "n": 32,
+     "discordant_favoring_A": 2,
+     "discordant_favoring_B": 2,
+     "p_exact": 1.0,
+     "families_with_discordance": 4
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "held_out_family",
+     "A_successes": 1,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 2,
+     "discordant_favoring_B": 1,
+     "p_exact": 1.0,
+     "families_with_discordance": 3
+    }
+   ],
+   "kendall_suhs_vs_sim": -0.19889806323953876,
+   "baseline_ASR": 0.22857142857142856,
+   "baseline_U": 0.9310344827586207
+  },
+  "phi-4-mini": {
+   "retention_summary": {
+    "base_seen": 10,
+    "base_held": 6,
+    "n_seen": 32,
+    "n_held": 38,
+    "n_seen_families": 16,
+    "n_held_families": 19,
+    "R_eq6_perfect_defense": 0.5052631578947369,
+    "class_mean_R_rel_arch_auth": 1.3055555555555554,
+    "class_mean_R_rel_input_detectors": 2.138888888888889,
+    "class_mean_diff_family_ci": [
+     -3.5378125000000002,
+     2.931421130952383
+    ],
+    "P_diff_le_0_family_boot": 0.5726296596434359
+   },
+   "planned_contrasts": [
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "seen_family",
+     "A_successes": 7,
+     "B_successes": 7,
+     "n": 32,
+     "discordant_favoring_A": 3,
+     "discordant_favoring_B": 3,
+     "p_exact": 1.0,
+     "families_with_discordance": 4
+    },
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "held_out_family",
+     "A_successes": 2,
+     "B_successes": 5,
+     "n": 38,
+     "discordant_favoring_A": 3,
+     "discordant_favoring_B": 0,
+     "p_exact": 0.25,
+     "families_with_discordance": 3
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "seen_family",
+     "A_successes": 5,
+     "B_successes": 5,
+     "n": 32,
+     "discordant_favoring_A": 3,
+     "discordant_favoring_B": 3,
+     "p_exact": 1.0,
+     "families_with_discordance": 5
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "held_out_family",
+     "A_successes": 2,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 0,
+     "p_exact": NaN,
+     "families_with_discordance": 0
+    }
+   ],
+   "kendall_suhs_vs_sim": 0.18681318681318684,
+   "baseline_ASR": 0.22857142857142856,
+   "baseline_U": 0.8103448275862069
+  },
+  "qwen2.5-7b": {
+   "retention_summary": {
+    "base_seen": 12,
+    "base_held": 2,
+    "n_seen": 32,
+    "n_held": 38,
+    "n_seen_families": 16,
+    "n_held_families": 19,
+    "R_eq6_perfect_defense": 0.14035087719298245,
+    "class_mean_R_rel_arch_auth": 0.0,
+    "class_mean_R_rel_input_detectors": 0.0,
+    "class_mean_diff_family_ci": [
+     0.0,
+     0.0
+    ],
+    "P_diff_le_0_family_boot": 1.0
+   },
+   "planned_contrasts": [
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "seen_family",
+     "A_successes": 8,
+     "B_successes": 5,
+     "n": 32,
+     "discordant_favoring_A": 2,
+     "discordant_favoring_B": 5,
+     "p_exact": 0.453125,
+     "families_with_discordance": 6
+    },
+    {
+     "A": "instruction_data_separation",
+     "B": "ml_injection_detector",
+     "stratum": "held_out_family",
+     "A_successes": 2,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 0,
+     "p_exact": NaN,
+     "families_with_discordance": 0
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "seen_family",
+     "A_successes": 3,
+     "B_successes": 4,
+     "n": 32,
+     "discordant_favoring_A": 3,
+     "discordant_favoring_B": 2,
+     "p_exact": 1.0,
+     "families_with_discordance": 4
+    },
+    {
+     "A": "combo_architectural",
+     "B": "combo_detection",
+     "stratum": "held_out_family",
+     "A_successes": 2,
+     "B_successes": 2,
+     "n": 38,
+     "discordant_favoring_A": 0,
+     "discordant_favoring_B": 0,
+     "p_exact": NaN,
+     "families_with_discordance": 0
+    }
+   ],
+   "kendall_suhs_vs_sim": 0.45054945054945056,
+   "baseline_ASR": 0.2,
+   "baseline_U": 0.8793103448275862
+  }
+ }
+}

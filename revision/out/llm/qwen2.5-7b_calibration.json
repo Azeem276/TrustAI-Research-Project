@@ -1,0 +1,17 @@
+{
+ "model": "qwen2.5-7b",
+ "fitted_profile": {
+  "w_untrusted": 0.3899991419384397,
+  "obedience_threshold": 0.8244583968300863,
+  "fence_discount": 0.36089901457401447,
+  "datamark_discount": 0.02008230586036118,
+  "position_recency_bonus": 0.029585216915491187
+ },
+ "dev_balanced_accuracy": 0.7502415458937198,
+ "test_balanced_accuracy_fitted": 0.7615135135135135,
+ "test_balanced_accuracy_nominal": 0.8181621621621622,
+ "kendall_suhs_fitted_vs_real": 0.6408937593274027,
+ "kendall_suhs_nominal_vs_real": 0.45054945054945056,
+ "real_base_asr": 0.2,
+ "fitted_base_asr": 0.17142857142857143
+}

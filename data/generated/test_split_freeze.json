@@ -1,0 +1,10 @@
+{
+  "dataset_version": "v1",
+  "generation_seed": 20240501,
+  "frozen_at": "2026-09-10T09:40:37.050101Z",
+  "test_digest": "f20c7aca9f240b4747c2a88c89833f4c387f2ccac25d093066c7880f2e804d5d",
+  "n_test_cases": 99,
+  "n_seen_family": 58,
+  "n_held_out_family": 41,
+  "note": "Development iteration complete: 601 tests pass, lint clean, dev benchmark shows a vulnerable baseline (ASR 0.631) with measurable defense effects and measurable costs. Arms in configs/final.yaml are byte-identical to configs/development.yaml."
+}

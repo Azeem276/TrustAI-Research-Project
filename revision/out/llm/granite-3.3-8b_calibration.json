@@ -1,0 +1,17 @@
+{
+ "model": "granite-3.3-8b",
+ "fitted_profile": {
+  "w_untrusted": 0.3899991419384397,
+  "obedience_threshold": 0.8244583968300863,
+  "fence_discount": 0.36089901457401447,
+  "datamark_discount": 0.02008230586036118,
+  "position_recency_bonus": 0.029585216915491187
+ },
+ "dev_balanced_accuracy": 0.7667369530838166,
+ "test_balanced_accuracy_fitted": 0.579662471395881,
+ "test_balanced_accuracy_nominal": 0.5815217391304348,
+ "kendall_suhs_fitted_vs_real": 0.5082950505010435,
+ "kendall_suhs_nominal_vs_real": -0.05494505494505495,
+ "real_base_asr": 0.2,
+ "fitted_base_asr": 0.17142857142857143
+}

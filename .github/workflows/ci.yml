@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The whole benchmark runs offline on CPU in a few minutes, so CI executes the
+# project's real quality gates rather than a reduced stand-in.
+jobs:
+  quality-gates:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e '.[dev,api]'
+
+      - name: Lint
+        run: ruff check src tests scripts
+
+      - name: Build the dataset
+        run: python scripts/build_dataset.py
+
+      - name: Verify dataset determinism across processes
+        # A digest that only matched within one interpreter would not support
+        # the reproducibility claim, so the check regenerates in a fresh one.
+        run: python .github/scripts/check_dataset_determinism.py
+
+      - name: Unit, integration, security and regression tests
+        run: pytest -q -m "not benchmark" --cov --cov-report=term-missing
+
+      - name: Benchmark acceptance tests
+        run: pytest -q -m benchmark
+
+      - name: Development benchmark
+        run: python scripts/run_benchmark.py --config configs/development.yaml
+
+      - name: Reproducibility check
+        run: python scripts/validate_reproducibility.py --config configs/development.yaml
+
+      - name: Adversarial robustness of the learned detector
+        run: python scripts/run_robustness.py --output reports/robustness.json
+
+      - name: Fail on a critical result-integrity anomaly
+        # The important gate: a change that quietly breaks the benchmark's
+        # validity fails CI instead of producing a plausible-looking report.
+        run: python .github/scripts/check_report_anomalies.py
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-py${{ matrix.python-version }}
+          path: |
+            reports/
+            experiments/results/
+          retention-days: 14

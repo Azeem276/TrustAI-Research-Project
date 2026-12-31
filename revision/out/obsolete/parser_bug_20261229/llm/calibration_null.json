@@ -1,0 +1,80 @@
+{
+ "qwen2.5-7b": {
+  "tau_random_median": 0.6408937593274027,
+  "tau_random_p90": 0.6558659933588099,
+  "tau_fitted": 0.6408937593274027,
+  "fitted_percentile": 0.6916666666666667,
+  "spearman_devfit_vs_testtau": -0.002836370638893042,
+  "tau_leave_one_model_out": 0.6408937593274027,
+  "tau_own_best_in_sample": 0.6408937593274027,
+  "frac_random_tau_positive": 1.0,
+  "tau_random_p10": 0.45054945054945056,
+  "tau_nominal": 0.45054945054945056,
+  "frac_random_beating_nominal": 0.8166666666666667
+ },
+ "mistral-7b": {
+  "tau_random_median": 0.32508904537360833,
+  "tau_random_p90": 0.47176325838089844,
+  "tau_fitted": 0.33149677206589795,
+  "fitted_percentile": 0.7833333333333333,
+  "spearman_devfit_vs_testtau": 0.26653631801682615,
+  "tau_leave_one_model_out": 0.33149677206589795,
+  "tau_own_best_in_sample": 0.33149677206589795,
+  "frac_random_tau_positive": 0.7333333333333333,
+  "tau_random_p10": -0.18681318681318684,
+  "tau_nominal": -0.18681318681318684,
+  "frac_random_beating_nominal": 0.8416666666666667
+ },
+ "gemma-2-9b": {
+  "tau_random_median": 0.5888888888888889,
+  "tau_random_p90": 0.8446223303090916,
+  "tau_fitted": 0.5888888888888889,
+  "fitted_percentile": 0.725,
+  "spearman_devfit_vs_testtau": 0.007441280216582084,
+  "tau_leave_one_model_out": 0.5888888888888889,
+  "tau_own_best_in_sample": 0.5888888888888889,
+  "frac_random_tau_positive": 0.9833333333333333,
+  "tau_random_p10": 0.22099784804393197,
+  "tau_nominal": 0.22099784804393197,
+  "frac_random_beating_nominal": 0.825
+ },
+ "granite-3.3-8b": {
+  "tau_random_median": 0.4640954808922571,
+  "tau_random_p90": 0.5177889421253763,
+  "tau_fitted": 0.5082950505010435,
+  "fitted_percentile": 0.7833333333333333,
+  "spearman_devfit_vs_testtau": 0.5700211587079934,
+  "tau_leave_one_model_out": 0.5082950505010435,
+  "tau_own_best_in_sample": 0.5082950505010435,
+  "frac_random_tau_positive": 0.8333333333333334,
+  "tau_random_p10": -0.05494505494505495,
+  "tau_nominal": -0.05494505494505495,
+  "frac_random_beating_nominal": 0.8583333333333333
+ },
+ "olmo-2-7b": {
+  "tau_random_median": 0.26519741765271837,
+  "tau_random_p90": 0.42809624960871767,
+  "tau_fitted": -0.19889806323953876,
+  "fitted_percentile": 0.14166666666666666,
+  "spearman_devfit_vs_testtau": -0.578624527534422,
+  "tau_leave_one_model_out": 0.2777777777777778,
+  "tau_own_best_in_sample": -0.19889806323953876,
+  "frac_random_tau_positive": 0.75,
+  "tau_random_p10": -0.19889806323953876,
+  "tau_nominal": -0.19889806323953876,
+  "frac_random_beating_nominal": 0.8583333333333333
+ },
+ "phi-4-mini": {
+  "tau_random_median": 0.5745944049142231,
+  "tau_random_p90": 0.6558659933588099,
+  "tau_fitted": 0.5745944049142231,
+  "fitted_percentile": 0.725,
+  "spearman_devfit_vs_testtau": 0.0004695580251605212,
+  "tau_leave_one_model_out": 0.5745944049142231,
+  "tau_own_best_in_sample": 0.5745944049142231,
+  "frac_random_tau_positive": 0.975,
+  "tau_random_p10": 0.18681318681318684,
+  "tau_nominal": 0.18681318681318684,
+  "frac_random_beating_nominal": 0.8166666666666667
+ }
+}
