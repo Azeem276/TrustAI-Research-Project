@@ -11,13 +11,21 @@ suspicious results before any conclusion is drawn. The whole benchmark runs
 offline on CPU in about four minutes, with bit-identical results on any machine
 and no API key.
 
-> **Read this before quoting any number.** The frozen benchmark evaluates a
+> **Current study.** The current results evaluate six open-weight language models
+> (3.8–9B parameters) and the simulator on benchmark v2. The data are in
+> `data/generated/benchmark_v2.json`, the analysis plan in
+> [`revision/ANALYSIS_PLAN_V2.md`](revision/ANALYSIS_PLAN_V2.md) and the results in
+> `revision/out/analysis_bench_v2/` and `revision/out/analysis_bench_v2u/`. Unless
+> marked as v2, the rest of this README describes the earlier v1 study, which used
+> the simulator alone.
+
+> **Read this before quoting any v1 number.** The frozen v1 benchmark evaluates a
 > *deterministic simulator* of an instruction-following model, not a production
 > LLM. The absolute rates are properties of a declared vulnerability profile;
 > only the relative comparison between arms is intended to transfer. See
 > [`LIMITATIONS.md`](LIMITATIONS.md) §1.
 
-The full study is written up in [`TECHNICAL_REPORT.md`](TECHNICAL_REPORT.md) —
+The earlier v1 study is written up in [`TECHNICAL_REPORT.md`](TECHNICAL_REPORT.md) —
 which is a technical report, **not a peer-reviewed publication**. A preprint of
 an earlier version of the study is on [Zenodo](https://doi.org/10.5281/zenodo.23163268),
 and manuscripts based on this work have been submitted to journals; none has been

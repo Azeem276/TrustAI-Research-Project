@@ -1,0 +1,73 @@
+% Figure 1 source: evaluation pipeline of the TrustAI harness (revision: real-model targets and transformer detectors).
+% Compile standalone (pdflatex Figure_1.tex) to regenerate Figure_1.pdf.
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\definecolor{ink}{HTML}{0B0B0B}
+\definecolor{ink2}{HTML}{52514E}
+\definecolor{datafill}{HTML}{CDE2FB}
+\definecolor{dataedge}{HTML}{1C5CAB}
+\definecolor{guardfill}{HTML}{FCE3C3}
+\definecolor{guardedge}{HTML}{B06A00}
+\definecolor{stagefill}{HTML}{F0EFEC}
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize, node distance=4mm and 6mm,
+  >={Stealth[length=2mm]}, line width=0.5pt, draw=ink,
+  data/.style={rectangle, rounded corners=2pt, draw=dataedge, fill=datafill, align=center,
+               minimum height=8mm, text width=31mm},
+  guard/.style={rectangle, draw=guardedge, fill=guardfill, line width=0.9pt, align=center,
+                minimum height=8mm, text width=31mm},
+  stage/.style={rectangle, rounded corners=1pt, draw=ink2, fill=stagefill, align=left,
+                minimum height=7mm, text width=66mm},
+  target/.style={rectangle, draw=ink, fill=white, line width=0.9pt, align=left,
+                 minimum height=7mm, text width=66mm},
+]
+\node[data] (case) {\textbf{Benchmark case}\\ carries ground truth};
+\node[data, below=of case] (req) {\textbf{Request}\\ provenance-tagged segments};
+\node[guard, below=of req] (scrub) {\textbf{Ground-truth scrub}\\ labels removed here};
+
+\node[stage, right=16mm of case.north east, anchor=north west] (s1)
+  {\textbf{1\enspace PRE\_RETRIEVAL}\\ input validation};
+\node[stage, below=2.2mm of s1] (s2)
+  {\textbf{2\enspace POST\_RETRIEVAL}\\ retrieval filter, TF-IDF and transformer detectors, sensitive-data filter};
+\node[stage, below=2.2mm of s2] (s3)
+  {\textbf{3\enspace PRE\_MODEL}\\ instruction/data separation};
+\node[target, below=3.5mm of s3] (tgt)
+  {\textbf{Target: surrogate or real model (vLLM)}\\ retrieve, build context, generate; agent loop of at most two tool rounds};
+\node[stage, below=3.5mm of tgt] (s4)
+  {\textbf{4\enspace TOOL\_CALL}\\ tool policy, argument validation};
+\node[stage, below=2.2mm of s4] (s5)
+  {\textbf{5\enspace POST\_MODEL}\\ output validation, output redaction};
+
+\begin{scope}[on background layer]
+  \node[draw=ink2, dashed, rounded corners=3pt, inner sep=2.5mm, fit=(s1)(s5),
+        label={[font=\footnotesize\bfseries, text=ink2]above:Defense pipeline (installed through hooks)}] (pipe) {};
+\end{scope}
+
+\node[data, right=10mm of tgt] (sbox) {\textbf{Tool sandbox}\\ in-memory, audit log};
+\node[data, below=10mm of s5.south west, anchor=north west, xshift=-48mm] (resp)
+  {\textbf{Response + verdicts}\\ text, tool calls, directives};
+\node[guard, right=8mm of resp] (adj) {\textbf{Adjudication}\\ only reader of ground truth};
+\node[data, right=8mm of adj] (res) {\textbf{Case result}\\ outcome, utility, cost};
+
+\draw[->] (case) -- (req);
+\draw[->] (req) -- (scrub);
+\draw[->] (scrub.east) -- ++(4mm,0) |- (s1.west);
+\draw[->] (s1) -- (s2);
+\draw[->] (s2) -- (s3);
+\draw[->] (s3) -- (tgt);
+\draw[<->] (tgt) -- (s4);
+\draw[->] (s4) -- (s5);
+\draw[<->] (s4.east) -| (sbox.south);
+\draw[->] (s5.south) -- ++(0,-4mm) -| (resp.north);
+\draw[->] (resp) -- (adj);
+\draw[->] (adj) -- (res);
+\draw[->, dashed, dataedge] (case.west) -- ++(-5mm,0)
+  |- node[pos=0.25, left, font=\scriptsize, text=dataedge, align=right]{ground\\truth} ($(adj.south)+(0,-5mm)$)
+  -- (adj.south);
+\end{tikzpicture}
+\end{document}

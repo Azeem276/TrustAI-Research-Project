@@ -1,0 +1,39 @@
+% Figure 2 source: design of the two benchmarks and the analyses. Compile standalone.
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{ink2}{HTML}{52514E}
+\definecolor{blue}{HTML}{0072B2}
+\definecolor{orange}{HTML}{D55E00}
+\begin{document}
+\begin{tikzpicture}[font=\scriptsize, >={Stealth[length=1.8mm]}, line width=0.5pt,
+  cell/.style={draw=ink2, minimum width=17mm, minimum height=10mm, align=center, inner sep=1pt},
+  lab/.style={align=center, text=ink2}, ttl/.style={font=\scriptsize\bfseries, anchor=west},
+  box/.style={draw=ink2, rounded corners=2pt, fill=black!4, align=left, text width=48mm, inner sep=3pt}]
+\newcommand{\design}[6]{%
+  \begin{scope}[shift={(#1,0)}]
+  \node[cell, fill=blue!12] (a) at (0,0) {#2};
+  \node[cell, fill=orange!#6] (b) at (17mm,0) {#3};
+  \node[cell, fill=blue!12] (c) at (0,-10mm) {#4};
+  \node[cell, fill=orange!14] (d) at (17mm,-10mm) {#5};
+  \node[lab] at (0,8.5mm) {plain or\\ development};
+  \node[lab] at (17mm,8.5mm) {held-out\\ obfuscation};
+  \node[lab, anchor=east] at (-9.5mm,0) {seen\\ families};
+  \node[lab, anchor=east] at (-9.5mm,-10mm) {held-out\\ families};
+  \end{scope}}
+\design{0}{\textbf{32}}{\textbf{0}}{\textbf{6}}{\textbf{32}}{0}
+\design{64mm}{\textbf{45}}{\textbf{45}}{\textbf{90}}{\textbf{90}}{14}
+\node[ttl] at (-24mm,16mm) {(a) v1: confounded (70 attacks)};
+\node[ttl] at (40mm,16mm) {(b) v2: crossed (270 attacks)};
+\node[lab, align=left, anchor=north west, text width=50mm] at (-24mm,-17mm) {21 attacks unreachable on real models; stock phrases shared by all families};
+\node[lab, align=left, anchor=north west, text width=52mm] at (40mm,-17mm) {every attack reachable; run with stock phrases (\emph{framed}, frozen) and without (\emph{unframed}, exploratory)};
+\node[ttl] at (100mm,16mm) {(c) Analyses, for each target};
+\node[box, anchor=north west] (q1) at (101mm,12mm) {\textbf{Decision:} break-even cost $\kappa^{*}$ of the minimum-ASR arm};
+\node[box, anchor=north west] (q2) at (101mm,1.5mm) {\textbf{Generalization:} relative reduction $\rho$ by family, obfuscation and framing};
+\node[box, anchor=north west] (q3) at (101mm,-9mm) {\textbf{Transfer:} Kendall $\tau_b$ of arm orderings; surrogate against other models and trivial rules};
+\end{tikzpicture}
+\end{document}
