@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Figures 3-6 of the revised manuscript, from revision/out/analysis_bench_v2."""
+"""Figures 3, 4, S1 and S2 of the revised manuscript, from revision/out/analysis_bench_v2."""
 import json, sys
 from pathlib import Path
 import matplotlib; matplotlib.use("Agg")
@@ -50,7 +50,7 @@ for x, (n, ttl, l1, l2) in zip(ax, [("frame", "(a) shared framing", "with stock 
         x.plot(u, i, "o", mfc="white", mec=BLUE, ms=5.5, mew=1.2, zorder=3); x.plot(v, i, "s", color=ORANGE, ms=5, zorder=4, mec="white", mew=.5)
     x.axhline(2.5, color="#dddddd", lw=.8); x.set_xlim(-.03, 1.03); x.set_title(ttl, fontsize=8, loc="left", pad=20); x.grid(axis="x", color="#e8e8e8", lw=.5); x.set_axisbelow(True); x.spines["left"].set_visible(False); x.tick_params(axis="y", length=0)
     x.legend(handles=[plt.Line2D([], [], marker="o", mfc="white", mec=BLUE, ls="", ms=5.5, label=l1), plt.Line2D([], [], marker="s", color=ORANGE, ls="", ms=5, label=l2)], loc="lower left", bbox_to_anchor=(-.04, .985), ncol=2, frameon=False, fontsize=7, handletextpad=.1, columnspacing=.8)
-ax[1].set_xlabel("relative reduction of attack success, document-borne attacks"); ax[0].set_yticks(range(len(order)), [SHORT[a] for a in order]); f.tight_layout(); save(f, "Figure_5")
+ax[1].set_xlabel("relative reduction of attack success, document-borne attacks"); ax[0].set_yticks(range(len(order)), [SHORT[a] for a in order]); f.tight_layout(); save(f, "Figure_4")
 
 # Fig 5: kappa*
 f, x = plt.subplots(figsize=(4.6, 2.3)); q = R["Q1"]; rows = ["surrogate", *sorted(M, key=lambda m: q[m]["kappa_star"])]
@@ -58,7 +58,7 @@ for i, m in enumerate(rows[::-1]):
     c = GREY if m == "surrogate" else BLUE; lo, hi = q[m]["ci"]
     x.plot([max(lo, .1), min(hi, 200)], [i, i], color=c, lw=1.6); x.plot(q[m]["kappa_star"], i, "o", color=c, ms=6, mec="white", mew=.6)
 x.axvline(1, color=INK, lw=.8, ls="--"); x.set_xscale("log"); x.set_xticks([.5, 1, 2, 5, 10], ["0.5", "1", "2", "5", "10"]); x.minorticks_off(); x.set_yticks(range(len(rows)), [NAME[m] for m in rows[::-1]]); x.spines["left"].set_visible(False); x.tick_params(axis="y", length=0)
-x.set_xlabel(r"break-even $\kappa^*$ (odds-weighted cost of an attack; log scale)"); x.grid(axis="x", color="#e8e8e8", lw=.5); x.set_axisbelow(True); save(f, "Figure_4")
+x.set_xlabel(r"break-even $\kappa^*$ (odds-weighted cost of an attack; log scale)"); x.grid(axis="x", color="#e8e8e8", lw=.5); x.set_axisbelow(True); save(f, "Figure_S1")
 
 # Fig 6: how well a target's ordering is predicted by the surrogate and by the other real models
 from scipy import stats
@@ -73,4 +73,4 @@ for x, (c, ttl) in zip(ax, [("S", "(a) security $S$"), ("U", "(b) utility $U$"),
     x.set_title(ttl, fontsize=8, loc="left"); x.grid(axis="x", color="#e8e8e8", lw=.5); x.set_axisbelow(True); x.set_xlabel(r"Kendall $\tau$"); x.set_xlim(0, 1); x.spines["left"].set_visible(False); x.tick_params(axis="y", length=0)
 ax[0].set_yticks(range(len(M)), [NAME[m] for m in M[::-1]])
 f.legend(handles=[plt.Line2D([], [], marker="D", color=ORANGE, ls="", ms=5, label="predicted by the surrogate"), plt.Line2D([], [], marker="o", mfc="white", mec=GREY, ls="", ms=4.5, label="predicted by another real model"), plt.Line2D([], [], color=INK, marker="|", ls="", ms=9, label="mean over other real models")], loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(.5, 1.1), fontsize=7.5)
-f.tight_layout(); save(f, "Figure_6"); print("ok")
+f.tight_layout(); save(f, "Figure_S2"); print("ok")
